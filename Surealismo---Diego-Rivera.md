@@ -11,4 +11,4 @@ Localização: Desconhecida.
 
 Nome do Quadro: Carregador de Flores<br>
 ![](https://2.bp.blogspot.com/_vYCtUIcGHXI/R-OGhLrIcTI/AAAAAAAAA7w/dAXfGugjV6c/s400/flower_carrier.jpg)<br>
-Localização: Desconhecida.
+Localização:  Museu Mural Diego Rivera, Cidade do México, México.
