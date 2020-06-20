@@ -7,6 +7,6 @@ pintando_sete_grupo8 wiki!
 
 [SUREALISMO - Salvador Dali](https://github.com/leozamoiski/pintando_sete_grupo8/wiki/Surealismo---Salvador-Dali)<br>
 
-[BARROCO - Rembrandt](https://github.com/leozamoiski/pintando_sete_grupo8/wiki/Barroco---Rembrandt)<br>
+[BARROCO - Rembrandt](https://github.com/leozamoiski/pintando_sete_grupo8/wiki/Barroco-Rembrandt)<br>
 
 
