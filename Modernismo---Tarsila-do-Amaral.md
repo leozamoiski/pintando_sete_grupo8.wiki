@@ -10,6 +10,6 @@ Nome do Quadro: Abaporu<br>
 Localização: Museu de Arte Latino-americana de Buenos Aires.
 
 **Quadros:<br><br>**
-Nome do Quadro: A Cuca<br>
-![](http://escoladigital-prod.s3.amazonaws.com/escoladigital/uploads/oda/picture/567929a669702d0f30ec0700/Tarcilia_Amaral_Cuca.PNG)<br>
-Localização: Museum of the Resistance and Deportation of Isère.
+Nome do Quadro: Operários<br>
+![](https://4.bp.blogspot.com/-_Dzzyx62la4/U5TJGMFrxJI/AAAAAAAAAFU/B_LRlsDAbxM/s1600/operarios.jpg)<br>
+Localização: Palácio Boa Vista.
