@@ -4,7 +4,7 @@ escola artística: Surrealista <br>
 data de nascimento: 11 de maio 1904 <br>
 data de falecimento: 23 de janeiro de 1989 <br>
 
-**Quadros: <br>**
+**<center>Quadros:</center> <br>**
 ![](https://upload.wikimedia.org/wikipedia/commons/8/80/Salvador_Dali_The_Rainbow_1972.jpg)<br>
 nome do quadro: O Arco-Íris 1972<br>
 localização: Centro M.T. Abraham de Artes Visuais.
