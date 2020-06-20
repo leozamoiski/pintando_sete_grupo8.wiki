@@ -4,7 +4,7 @@ escola artística: Surrealista <br>
 data de nascimento: 11 de maio 1904 <br>
 data de falecimento: 23 de janeiro de 1989 <br>
 
-**<center>Quadros:</center> <br>**
+**Quadros:<br>**
 ![](https://upload.wikimedia.org/wikipedia/commons/8/80/Salvador_Dali_The_Rainbow_1972.jpg)<br>
 nome do quadro: O Arco-Íris 1972<br>
 localização: Centro M.T. Abraham de Artes Visuais.
@@ -13,9 +13,5 @@ localização: Centro M.T. Abraham de Artes Visuais.
 nome do quadro: A Persistência da Memória<br>
 Localização	Museu de Arte Moderna, Nova Iorque.
 
-
-
-
 ## 
 
-**Tarsila do Amaral**
